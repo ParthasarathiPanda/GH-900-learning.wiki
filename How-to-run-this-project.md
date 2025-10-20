@@ -10,4 +10,4 @@ To run this project follow the below steps
 
 Code is ready to run
 
-Note- og the port 80 is not allowed on the server allow port 80
+Note- if the port 80 is not allowed on the server allow port 80
